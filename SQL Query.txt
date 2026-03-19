@@ -1,0 +1,44 @@
+--Admin Table For Admin Login
+
+--CREATE TABLE Admin
+--(
+--ID INT Identity(1,1) PRIMARY KEY,
+--UserName VARCHAR(50),
+--Password INT,
+--);
+
+
+--Customer Master
+
+--CREATE TABLE CustomerMaster
+--(
+--CustID INT Identity(100,1) PRIMARY KEY,
+--CustName VARCHAR(50),
+--Address VARCHAR(50),
+--MobileNumber INT
+--);
+
+
+--Product Master
+
+--CREATE TABLE ProductMaster
+--(
+--ProdID INT Identity(200,1) PRIMARY KEY,
+--ProdName VARCHAR(50),
+--Price INT,
+--Qty INT
+--);
+
+-- Bill Details Table 
+
+--CREATE TABLE BillDetails
+--(
+--BillNo INT Identity(300,1) PRIMARY KEY,
+--CustID INT,
+--ProdID INT,
+--Qty INT,
+--Total_Bill INT,
+
+--FOREIGN KEY (CustID) REFERENCES CustomerMaster(CustID),
+--FOREIGN KEY (ProdID) REFERENCES ProductMaster(ProdID)
+--);
